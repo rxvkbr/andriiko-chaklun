@@ -1,0 +1,35 @@
+name: "Фраза, колір або переклад · A line, a colour or a translation"
+description: "Маленький внесок теж внесок."
+body:
+  - type: markdown
+    attributes:
+      value: "Цю форму бачать усі, тож не пиши тут особистих даних. *This form is public. You can write in English.*"
+  - type: dropdown
+    id: shcho
+    attributes:
+      label: "Що це? · What is it?"
+      options:
+        - "Фраза · A line"
+        - "Колір · A colour"
+        - "Переклад · A translation"
+        - "Інше · Something else"
+    validations:
+      required: true
+  - type: textarea
+    id: tekst
+    attributes:
+      label: "Розкажи · Tell us"
+      description: "Фраза й хто її каже, колір і де він буде, або переклад зі slova.json."
+    validations:
+      required: true
+  - type: input
+    id: avtor
+    attributes:
+      label: "Як тебе підписати? · How should we credit you?"
+  - type: checkboxes
+    id: umovy
+    attributes:
+      label: "Умови · Terms"
+      options:
+        - label: "Це моє, і я погоджуюся з умовами з CONTRIBUTING.md · This is mine, and I agree to the terms in CONTRIBUTING.md"
+          required: true

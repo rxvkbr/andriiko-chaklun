@@ -1,0 +1,38 @@
+name: "Новий кістяк · New skeleton"
+description: "Придумай, хто ще стане поруч з Андрійком. Малювати не обов'язково."
+title: "Кістяк: "
+body:
+  - type: markdown
+    attributes:
+      value: "Цю форму бачать усі, тож не пиши тут особистих даних. *This form is public. You can write in English.*"
+  - type: input
+    id: rich
+    attributes:
+      label: "Що він зберіг? · What does it keep?"
+      placeholder: "ключ від дому · a house key"
+    validations:
+      required: true
+  - type: input
+    id: fraza
+    attributes:
+      label: "Що він каже? · What does it say?"
+      description: "Одна фраза, найкраще до п'яти слів. · One short line."
+      placeholder: "Двері ще є. · The door is still there."
+    validations:
+      required: true
+  - type: textarea
+    id: maliunok
+    attributes:
+      label: "Малюнок, якщо є · A drawing, if you have one"
+      description: "Перетягни сюди файл або фото малюнка. Якщо малюєш із ШІ, напиши про це. · Drop a file or a photo here."
+  - type: input
+    id: avtor
+    attributes:
+      label: "Як тебе підписати? · How should we credit you?"
+  - type: checkboxes
+    id: umovy
+    attributes:
+      label: "Умови · Terms"
+      options:
+        - label: "Це моє, і я погоджуюся з умовами з CONTRIBUTING.md · This is mine, and I agree to the terms in CONTRIBUTING.md"
+          required: true
